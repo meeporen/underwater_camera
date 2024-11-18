@@ -85,7 +85,8 @@ def stream(flag):
     paused_button = st.button("Paused")
     
     if not paused_button or flag:
-        cap = freenect.sync_get_video()[0]
+        # cap = freenect.sync_get_video()[0]
+        cap = cv2.VideoCapture(0)
         frame_placeholder = st.empty()
         
         while True:
